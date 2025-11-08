@@ -1,0 +1,100 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #fff;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+}
+
+h1, h2 {
+    color: #005f73;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+button, .btn {
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: #023e8a;
+    transform: translateY(-2px);
+}
+
+form {
+    text-align: left;
+}
+
+.question {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+.question p {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.likert-scale {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.likert-scale li {
+    text-align: center;
+}
+
+.likert-scale label {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.likert-scale input[type="radio"] {
+    margin-top: 5px;
+}
+
+#resultado-container h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+#resultado-container h2 {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 2rem;
+}
